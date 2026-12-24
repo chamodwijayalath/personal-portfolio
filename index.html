@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+ <link rel="icon" type="image/svg+xml" href="favicon.svg"> 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090b0e">
@@ -69,7 +70,85 @@ footer{padding:26px 0 35px;display:flex;justify-content:space-between;gap:20px;c
 .reveal{opacity:0;transform:translateY(13px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:42px;padding:76px 0}.hero-aside{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.aside-label,.status{grid-column:1/-1}.about-layout{grid-template-columns:1fr;gap:35px}.research-grid{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr}.section-head{grid-template-columns:100px 1fr}.project{grid-template-columns:35px 1fr}.project-meta{grid-column:2;text-align:left}}
 @media(max-width:540px){.shell{width:calc(100% - 34px)}header{height:68px}.nav{gap:14px;font-size:11px}.nav a:nth-child(2),.nav a:nth-child(3){display:none}.hero{padding:66px 0}.intro{font-size:15px}h1{font-size:51px}.section{padding:58px 0}.section-head{grid-template-columns:1fr;gap:10px;margin-bottom:28px}.section-index{padding:0}.research-grid,.skills-grid{grid-template-columns:1fr}.research-card{min-height:0}.contact-panel{padding:25px;display:block}.contact-panel .button{margin-top:22px}footer{display:block}footer span{display:block;margin:5px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .hero::before {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* FUTURISTIC AI HERO ENHANCEMENT */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: 4%;
+  top: 5%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(75, 190, 160, 0.13),
+    rgba(50, 130, 180, 0.05) 45%,
+    transparent 70%
+  );
+  filter: blur(25px);
+  z-index: -1;
+  animation: aiGlow 7s ease-in-out infinite alternate;
+}
+
+.hero h1 span {
+  background: linear-gradient(
+    100deg,
+    #b5d7c8,
+    #70dcca,
+    #a4c9ff
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.kicker {
+  text-shadow: 0 0 15px rgba(120, 220, 190, 0.3);
+}
+
+.button.primary {
+  box-shadow: 0 0 20px rgba(130, 220, 190, 0.12);
+}
+
+.button.primary:hover {
+  box-shadow: 0 0 28px rgba(130, 220, 190, 0.3);
+}
+
+.profile-photo {
+  box-shadow: 0 0 35px rgba(100, 200, 170, 0.08);
+}
+
+@keyframes aiGlow {
+  from {
+    transform: translateY(-10px) scale(0.95);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(20px) scale(1.1);
+    opacity: 1;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -93,7 +172,7 @@ footer{padding:26px 0 35px;display:flex;justify-content:space-between;gap:20px;c
     </div>
   </div>
   <aside class="hero-aside reveal">
-    <img class="profile-photo" src="assets/profile.webp" alt="Portrait photo of the portfolio owner">
+    <img class="profile-photo" src="profile.webp" alt="Portrait photo of the portfolio owner">
     <div class="aside-label">Current orientation</div>
     <div class="status"><i class="dot"></i> Learning, building and exploring</div>
     <div class="aside-row"><span>Primary interest</span><strong>AI & Medical AI</strong></div>
@@ -103,21 +182,81 @@ footer{padding:26px 0 35px;display:flex;justify-content:space-between;gap:20px;c
   </aside>
 </section>
 
+
 <section class="section" id="about">
-  <div class="section-head reveal"><div class="section-index">01 / PROFILE</div><div><h2>Research-minded.<br>Grounded in engineering.</h2><p class="section-lead">A growing technical practice shaped by curiosity, careful learning and a desire to solve real problems.</p></div></div>
+  <div class="section-head reveal">
+    <div class="section-index">01 / PROFILE</div>
+    <div>
+      <h2>Curious by nature.<br>Driven by research.</h2>
+      <p class="section-lead">
+        An aspiring computer scientist exploring the intersection
+        of artificial intelligence, technology and scientific discovery.
+      </p>
+    </div>
+  </div>
+
   <div class="about-layout">
     <div class="about-copy reveal">
-      <p>I’m currently studying <strong>Computer Science at NSBM Green University</strong>. My interests sit at the intersection of software, data and intelligent systems, with a particular curiosity about how AI can support better healthcare research and decision-making.</p>
-      <p>Right now, I’m strengthening my Python and machine learning foundations, developing practical software projects and learning how collaborative open-source development works. I value clear thinking, reproducible work and steady progress over technology for its own sake.</p>
-      <p>This site is a living record of that journey: projects, experiments, research interests and lessons learned along the way.</p>
+      <p>
+        I'm <strong>Chamod Wijayalath</strong>, a second-year
+        <strong>Computer Science undergraduate at NSBM Green University</strong>,
+        Sri Lanka. I'm passionate about understanding how technology
+        can solve meaningful real-world problems.
+      </p>
+
+      <p>
+        My primary interests include
+        <strong>Artificial Intelligence, Machine Learning and Medical AI</strong>.
+        I'm particularly interested in exploring how intelligent systems
+        can contribute to healthcare research, scientific innovation
+        and better decision-making.
+      </p>
+
+      <p>
+        Currently, I'm strengthening my Python programming,
+        machine learning and software development foundations
+        while building practical projects and exploring open-source
+        communities.
+      </p>
+
+      <p>
+        My long-term ambition is to grow into a research scientist
+        and contribute to meaningful discoveries through computer science.
+        This portfolio documents my academic journey, projects
+        and continuous learning.
+      </p>
     </div>
+
     <div class="principles reveal">
-      <div class="principle"><div class="num">01</div><div><strong>Evidence over hype</strong><span>Understand the problem and evaluate ideas carefully.</span></div></div>
-      <div class="principle"><div class="num">02</div><div><strong>Build to understand</strong><span>Turn concepts into working, documented projects.</span></div></div>
-      <div class="principle"><div class="num">03</div><div><strong>Learn in the open</strong><span>Share progress and contribute to technical communities.</span></div></div>
+      <div class="principle">
+        <div class="num">01</div>
+        <div>
+          <strong>Research with Purpose</strong>
+          <span>Explore meaningful questions and evidence-based solutions.</span>
+        </div>
+      </div>
+
+      <div class="principle">
+        <div class="num">02</div>
+        <div>
+          <strong>Build & Experiment</strong>
+          <span>Transform computer science concepts into practical projects.</span>
+        </div>
+      </div>
+
+      <div class="principle">
+        <div class="num">03</div>
+        <div>
+          <strong>Think Beyond Technology</strong>
+          <span>Explore how AI can create positive real-world impact.</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
+
+
 
 <section class="section" id="research">
   <div class="section-head reveal"><div class="section-index">02 / INTERESTS</div><div><h2>Questions worth exploring.</h2><p class="section-lead">Areas I’m learning about and hope to investigate more deeply. These are interests, not claims of published research.</p></div></div>
@@ -159,16 +298,16 @@ footer{padding:26px 0 35px;display:flex;justify-content:space-between;gap:20px;c
 <section class="section" id="contact">
   <div class="contact-panel reveal">
     <div><div class="eyebrow">06 / CONTACT</div><h2>Good work begins with a conversation.</h2><p>Open to thoughtful discussions, learning opportunities and collaborative projects in technology and AI.</p></div>
-    <a class="button primary" href="mailto:your.email@example.com">Write an email <span class="arrow">↗</span></a>
+    <a class="button primary" href="mailto:chamodmadhusankhawijayalath@gmail.com">Write an Gmail <span class="arrow">↗</span></a>
   </div>
   <div class="socials">
-    <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn ↗</a>
-    <a href="mailto:your.email@example.com">Email ↗</a>
+    <a href="https://github.com/chamodwijayalath" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/chamod-wijayalath-079a513a4" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="mailto:chamodmadhusankhawijayalath@gmail.com">Gmail ↗</a>
   </div>
 </section>
 </main>
-<footer><span>© <span id="year"></span> YOUR NAME</span><span>Built with curiosity · Sri Lanka</span></footer>
+<footer><span>© <span id="year"></span> CHAMOD WIJAYALATH </span><span>Built with curiosity · Sri Lanka</span></footer>
 </div>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
